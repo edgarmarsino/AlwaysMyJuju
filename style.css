@@ -1,0 +1,88 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  background: #000000;
+  color: #e1e1e6;
+  font-family: Consolas, "JetBrains Mono", "Courier New", Menlo, monospace;
+  overflow: hidden;
+}
+
+.stage {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+}
+
+canvas {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  background: #000000;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.85);
+}
+
+.status {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.94);
+  color: #a8946f;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  transition: opacity 0.45s ease;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.status.hidden {
+  opacity: 0;
+}
+
+.controls {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 20;
+  display: flex;
+  gap: 10px;
+}
+
+.ctrl-btn {
+  padding: 10px 15px;
+  border: 1px solid rgba(255, 210, 74, 0.42);
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.72);
+  color: #ffd24a;
+  font-family: inherit;
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.ctrl-btn:hover {
+  background: rgba(255, 184, 22, 0.18);
+  border-color: rgba(255, 210, 74, 0.85);
+}
+
+.ctrl-btn:active {
+  transform: scale(0.96);
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sunflower Bouquet — Animated ASCII Art</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage">
+    <canvas id="canvas"></canvas>
+    <div id="status" class="status">Preparing bouquet...</div>
+    <audio id="bgm" src="07 The Fray - Look After You.mp3" loop preload="auto"></audio>
+    <div class="controls">
+      <button id="replay-btn" class="ctrl-btn" type="button" title="Replay bloom animation">
+        &#8635; Replay
+      </button>
+      <button id="music-toggle" class="ctrl-btn" type="button" aria-pressed="false">
+        &#9834; Play Music
+      </button>
+    </div>
+  </main>
+  <script src="bouquet.js"></script>
+</body>
+</html>
